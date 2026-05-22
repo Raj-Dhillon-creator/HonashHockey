@@ -1,0 +1,79 @@
+.programs h2{
+    display: flex;
+    justify-content: center;
+    font-size: 3.5rem;
+    margin-bottom: 50px;
+}
+.programs article article {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.programs article article .image {
+    width: 250px;
+    flex-shrink: 0;
+}
+
+.programs article article img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    display: block;
+}
+
+.programs article article h3,
+.programs article article p {
+    margin: 0;
+}
+
+.programs article article p {
+    margin-top: 10px;
+}
+#team{
+    text-align: center;
+    width: 100%;
+    padding: 5%;
+    font-size: 3.5rem;
+}
+
+
+
+.button {
+    border-radius: 50px; 
+}
+#calculateBtn{
+    border-radius: 8px;
+}
+
+.post.featured .image.main {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+
+}
+
+.post.featured .image.main img {
+    width: 75%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+}
+#about.post.featured{
+    padding-bottom: 20px !important;
+}
+#programs.programs{
+    padding-top: 60px !important;
+}
+
+h1,h2{
+  font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+}
+#feeResult{
+    display: none; 
+    color: #18bfef;
+}
